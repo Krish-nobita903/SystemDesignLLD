@@ -1,0 +1,9 @@
+package Introduction.DuckBehaviorImplementations.FlyImplementations;
+
+import Introduction.DuckBehaviors.FlyBehavior;
+
+public class FlyNoWay implements FlyBehavior {
+    public void fly(){
+        System.out.println("Sorry !! I cannot fly ");
+    }
+}
